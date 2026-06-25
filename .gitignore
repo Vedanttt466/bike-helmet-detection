@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Dataset
+*.zip
+
+# Generated output
+runs/
+test/
+helmet_video/
+
+# Videos
+*.mp4
+*.avi
+
+# Misc
+victory
