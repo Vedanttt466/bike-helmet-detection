@@ -1,12 +1,12 @@
-# 🏍️ Bike Helmet Detection using YOLOv8
+# Bike Helmet Detection using YOLOv8
 
-## 📌 Overview
+##  Overview
 
 This project detects whether a motorcycle rider is wearing a helmet using a YOLOv8 object detection model. It can process images and videos and display the detection results with bounding boxes.
 
 ---
 
-## 🚀 Features
+##  Features
 
 - Helmet detection using YOLOv8
 - Image detection
@@ -17,7 +17,7 @@ This project detects whether a motorcycle rider is wearing a helmet using a YOLO
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python
 - YOLOv8 (Ultralytics)
@@ -27,7 +27,7 @@ This project detects whether a motorcycle rider is wearing a helmet using a YOLO
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 Bike-Helmet-Detection/
@@ -46,7 +46,7 @@ Bike-Helmet-Detection/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 Clone the repository
 
@@ -74,7 +74,7 @@ python gui.py
 
 ---
 
-## 📊 Model
+##  Model
 
 - Model: YOLOv8
 - Framework: Ultralytics
@@ -82,17 +82,12 @@ python gui.py
 
 ---
 
-## 📸 Results
+##  Results
 
 The model successfully detects:
 
-- Rider wearing helmet ✅
-- Rider without helmet ❌
+- Rider wearing helmet 
+- Rider without helmet 
 
----
-
-## 👨‍💻 Author
-
-**Vedant Hatpale**
 
 GitHub: https://github.com/Vedanttt466
